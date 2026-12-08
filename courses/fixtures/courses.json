@@ -1,0 +1,44 @@
+[
+  {
+    "model": "courses.course",
+    "pk": 1,
+    "fields": {
+      "title": "Python с нуля",
+      "short_description": "Синтаксис, функции и первые программы.",
+      "description": "Курс для начинающих.\nРазберём переменные, циклы, функции, работу с файлами и сделаем итоговый проект.",
+      "price": "15000.00",
+      "duration_weeks": 12,
+      "image": "courses/python.png",
+      "is_active": true,
+      "created_at": "2026-12-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "courses.course",
+    "pk": 2,
+    "fields": {
+      "title": "Веб-разработка на Django",
+      "short_description": "Модели, шаблоны, админка и свой сайт.",
+      "description": "Для тех, кто знает основы Python.\nСоздадим веб-приложение с базой данных и панелью управления.",
+      "price": "22000.00",
+      "duration_weeks": 10,
+      "image": "courses/django.png",
+      "is_active": true,
+      "created_at": "2026-12-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "courses.course",
+    "pk": 3,
+    "fields": {
+      "title": "HTML и CSS",
+      "short_description": "Вёрстка адаптивных страниц.",
+      "description": "Научимся верстать страницы, которые удобно открывать на телефоне и компьютере.",
+      "price": "9000.00",
+      "duration_weeks": 6,
+      "image": "courses/web.png",
+      "is_active": true,
+      "created_at": "2026-12-01T00:00:00Z"
+    }
+  }
+]

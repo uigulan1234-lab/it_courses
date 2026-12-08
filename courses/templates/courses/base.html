@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}IT-курсы{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'courses/css/style.css' %}">
+</head>
+<body>
+    <header>
+        <a class="logo" href="{% url 'home' %}">IT-курсы</a>
+        <nav>
+            <a href="{% url 'home' %}">Главная</a>
+            <a href="{% url 'home' %}#courses">Курсы</a>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>© 2026 IT-курсы. Учебный проект.</footer>
+</body>
+</html>

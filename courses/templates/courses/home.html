@@ -1,0 +1,29 @@
+{% extends 'courses/base.html' %}
+
+{% block title %}Главная — IT-курсы{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <h1>Начните карьеру в IT</h1>
+    <p>Практические курсы по программированию и веб-разработке.</p>
+    <a class="button" href="#courses">Выбрать курс</a>
+</section>
+
+<h2 id="courses">Наши курсы</h2>
+<div class="cards">
+    {% for course in courses %}
+        <article class="card">
+            {% if course.image %}
+                <img src="{{ course.image.url }}" alt="{{ course.title }}">
+            {% endif %}
+            <div class="card-body">
+                <h3><a href="{% url 'course_detail' course.pk %}">{{ course.title }}</a></h3>
+                <p>{{ course.short_description }}</p>
+                <p class="price">{{ course.price|floatformat:0 }} ₽ · {{ course.duration_weeks }} нед.</p>
+            </div>
+        </article>
+    {% empty %}
+        <p>Курсы скоро появятся.</p>
+    {% endfor %}
+</div>
+{% endblock %}

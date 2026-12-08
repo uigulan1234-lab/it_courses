@@ -1,0 +1,16 @@
+{% extends 'courses/base.html' %}
+
+{% block title %}{{ course.title }} — IT-курсы{% endblock %}
+
+{% block content %}
+<article class="detail">
+    <h1>{{ course.title }}</h1>
+    {% if course.image %}
+        <img src="{{ course.image.url }}" alt="{{ course.title }}">
+    {% endif %}
+    {{ course.description|linebreaks }}
+    <p>Длительность: {{ course.duration_weeks }} нед.</p>
+    <p class="price">{{ course.price|floatformat:0 }} ₽</p>
+    <a class="button" href="{% url 'home' %}#courses">← Все курсы</a>
+</article>
+{% endblock %}
