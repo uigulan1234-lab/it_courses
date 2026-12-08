@@ -5,7 +5,7 @@
 ## Запуск (нужен Python 3.10 или новее)
 
 ```bash
-git clone <ссылка на ваш репозиторий>
+git clone <https://github.com/uigulan1234-lab/it_courses>
 cd it_courses
 python -m venv venv
 source venv/bin/activate      # Linux/Mac
@@ -28,4 +28,18 @@ python manage.py runserver
 
 ## Скриншоты
 
-_Добавьте скриншоты главной страницы, страницы курса и админки._
+**Главная страница**
+
+![Главная страница](screenshots/home.png)
+
+**Страница курса**
+
+![Страница курса](screenshots/detail.png)
+
+**Главная страница админки**
+
+![Главная страница админки](screenshots/admin_index.png)
+
+**Список курсов в админке**
+
+![Список курсов в админке](screenshots/admin_list.png)
